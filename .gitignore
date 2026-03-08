@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# temporary files
+*.tmp
+*.log
+
+# optional analysis output
+Analysis/tmp
